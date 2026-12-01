@@ -2,13 +2,14 @@
 
 - componentType: `displayColumn`
 - identifierRequired: true
+- identifierProperty: `column`
 - appliesWhen: `region[identification.type] = interactiveReport`
 
 ## Properties
 
 ### identification
 
-- `column` — `<STRING>`; —; Yes; —; —; maxLength=128; —;
+- `column` — `<STRING>`; —; Yes; —; —; declarationIdentifier, maxLength=128; —;
 
 ### layout (direct group)
 

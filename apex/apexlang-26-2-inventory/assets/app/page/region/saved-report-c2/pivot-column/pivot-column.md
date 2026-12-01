@@ -2,7 +2,7 @@
 
 - componentType: `pivotColumn`
 - identifierRequired: false
-- appliesWhen: `savedReport[view.pivot] = Y` and `region[identification.type] = interactiveReport`
+- appliesWhen: `savedReport[view.pivot] = true` and `region[identification.type] = interactiveReport`
 
 ## Properties
 
