@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apex"
+  short_description: "Develop Oracle APEX applications"
+  default_prompt: "Use $apex to develop Oracle APEX applications."

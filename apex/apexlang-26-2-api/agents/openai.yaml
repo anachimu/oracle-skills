@@ -1,0 +1,4 @@
+interface:
+  display_name: "APEX API 26.2"
+  short_description: "Find Oracle APEX APIs for this release"
+  default_prompt: "Use $apexlang-26-2-api to find the right Oracle APEX API or syntax for this release."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apexlang Compile"
+  short_description: "Validate and compile APEXLang applications"
+  default_prompt: "Use $apexlang-compile to validate and compile APEXLang applications."

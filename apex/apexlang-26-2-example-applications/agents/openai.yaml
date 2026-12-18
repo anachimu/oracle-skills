@@ -1,0 +1,4 @@
+interface:
+  display_name: "APEXLang 26.2 Example Applications"
+  short_description: "Explore release-matched APEXLang examples"
+  default_prompt: "Use $apexlang-26-2-example-applications to explore release-matched APEXLang examples."

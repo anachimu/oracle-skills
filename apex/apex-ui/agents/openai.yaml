@@ -1,0 +1,4 @@
+interface:
+  display_name: "APEX UI"
+  short_description: "Design polished Oracle APEX pages and user flows"
+  default_prompt: "Use $apex-ui to design or improve this Oracle APEX experience."

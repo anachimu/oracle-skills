@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apex Utility Css"
+  short_description: "Find APEX utility CSS classes and tokens"
+  default_prompt: "Use $apex-utility-css to find APEX utility CSS classes and tokens."

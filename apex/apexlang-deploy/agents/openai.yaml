@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apexlang Deploy"
+  short_description: "Deploy APEXLang applications with SQLcl"
+  default_prompt: "Use $apexlang-deploy to deploy APEXLang applications with SQLcl."

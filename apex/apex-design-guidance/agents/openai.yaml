@@ -1,0 +1,4 @@
+interface:
+  display_name: "APEX Design Guidance"
+  short_description: "Apply APEX design guidance and guardrails"
+  default_prompt: "Use $apex-design-guidance to apply design guidance, guardrails, and best practices to this APEX application."

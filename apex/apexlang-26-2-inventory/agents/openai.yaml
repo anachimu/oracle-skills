@@ -1,0 +1,4 @@
+interface:
+  display_name: "APEXLang 26.2 Inventory"
+  short_description: "Find APEXLang components and properties"
+  default_prompt: "Use $apexlang-26-2-inventory to find APEXLang components and properties."

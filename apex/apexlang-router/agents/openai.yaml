@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apexlang Router"
+  short_description: "Select release-matched APEXLang skills"
+  default_prompt: "Use $apexlang-router to select release-matched APEXLang skills."
